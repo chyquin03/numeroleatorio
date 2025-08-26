@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Adivinhe o Número</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    .container { max-width: 400px; margin: auto; }
+    input[type="number"] { width: 100%; padding: 8px; font-size: 16px; }
+    button { padding: 10px 14px; font-size: 16px; margin-top: 8px; }
+    .mensagem { margin-top: 12px; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Adivinhe o Número</h1>
+    <p>Estou pensando em um número entre 1 e 20. Tente adivinhar!</p>
+
+    <input type="number" id="palpite" min="1" max="20" placeholder="Digite um número de 1 a 20" />
+    <button id="btnAdivinhar">Adivinhar</button>
+
+    <div id="dica" class="mensagem"></div>
+  </div>
+
+  <script src="numeroaleatorio.js"></script>
+</body>
+</html>
